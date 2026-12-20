@@ -14,8 +14,8 @@ src = uptimeflare.packages.${system}.src;
 
 ## What you get
 
-- The pin tracks commits rather than releases, so `version` is a date (`0-unstable-YYYY-MM-DD`) and `sourceRev` records the commit it resolves to.
-- UptimeFlare deploys as a Cloudflare Worker plus a Pages site, and its own build needs Node, `npm install`, `wrangler`, `next-on-pages`, and the upstream Terraform configuration. None of that is supplied here.
+- The pin tracks commits rather than releases, so `version` has the form `0.devYYYYMMDD+g<short-revision>` and `sourceRev` records the commit it resolves to.
+- UptimeFlare's own build requires Node and `npm install`. The Docker build uses `npx @cloudflare/next-on-pages`; `wrangler` is used for preview tooling. Terraform configuration is deployment tooling, not a build requirement. None of that is supplied here.
 - The output is a read-only store path. A build that writes into the tree (`npm install`, or substituting a generated `uptime.config.ts`) needs a writable copy of it first.
 
 See [LICENSE.md](LICENSE.md) for licensing and copyright, and [NOTICE.md](NOTICE.md) for the terms of upstream and distributed artifacts.
