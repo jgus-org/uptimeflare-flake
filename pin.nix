@@ -1,6 +1,6 @@
 # Auto-managed by `nix run .#update-version`. Manual edits will be overwritten by the next bump.
 {
-  sourceHash = "sha256-YN/dvQ9oxbVwDACJFH2F1O1bd+KOy1dGn7jDJR8pBu8=";
-  sourceRev = "c4712733d7f19961bc0c128b76a66f2f7cac00d3";
-  version = "0.dev20261218+gc4712733";
+  sourceHash = "sha256-532Kqqhf3dzPskD829yc1kt+BuB3XFKC6g1HjCMJOL4=";
+  sourceRev = "16041ac0bd56e3c0099add3832369bb9796fc438";
+  version = "0.dev20261220+g16041ac0";
 }
